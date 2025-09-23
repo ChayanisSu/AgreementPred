@@ -2,9 +2,9 @@
 AgreementPred_Codes folder contains scripts necessary to implement AgreementPred.
 
 # Data
-Due to limitation of space, uploading and downloading speed involving Github, the the data necessary to implement AgreementPred should be downloaded through OneDrive link below:
+Due to limitation of space, uploading and downloading speed involving Github, the the data necessary to implement AgreementPred should be downloaded through Zonodo link below:
 
-https://chula-my.sharepoint.com/:f:/g/personal/chayanis_su_chula_ac_th/EuYYZU-8BixIu-Ox3wkLp-gBTgIbj8HrHMBkDZvwx6kfWQ?e=NIJEOM
+https://zenodo.org/records/17169919
 
 Transfer all folders into Agreement_Codes main folder prior to implementing the scripts.
 
